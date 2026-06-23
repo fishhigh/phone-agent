@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AccessService Agent</string>
+    <string name="accessibility_service_description">为 AI Agent 提供读屏和自动化操作能力。仅在本地通信，不上传数据。</string>
+    <string name="foreground_notification_title">Agent 无障碍服务运行中</string>
+    <string name="foreground_notification_text">正在监听屏幕内容，提供自动化操作</string>
+    <string name="enable_accessibility">开启无障碍服务</string>
+    <string name="start_server">启动 HTTP 服务</string>
+    <string name="server_running">服务运行在 localhost:8765</string>
+</resources>
